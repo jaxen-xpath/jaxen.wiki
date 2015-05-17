@@ -2,4 +2,4 @@ Jaxen is an open source XPath library written in Java. It is adaptable to many d
 
 Due to the recent Codehaus shutdown, development is a bit confused right now. However the official repository is here at github. The current version is 1.1.6.
 
-The official site is, at least temporarily, http://www.cafeconleche.org/jaxen
+The official site is, at least temporarily, [http://www.cafeconleche.org/jaxen](http://www.cafeconleche.org/jaxen)
